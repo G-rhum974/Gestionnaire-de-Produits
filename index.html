@@ -6,6 +6,41 @@
   <title>GESTIONNAIRE DE PRODUITS</title>
 </head>
 <body>
-  <h1>GESTIONNAIRE DE PRODUITS</h1>
+  <!--  🧾 Titre de l'application -->
+  <h1>📦 Gestionnaire de Produits</h1>
+
+  <!-- ✏️ Formulaire pour ajouter un produit -->
+   <section id="ajouter-produit">
+    <h2> ➕ Ajouter un produit</h2>
+
+    <!-- Label = texte visible qui décrit le champ -->
+     <label for="nom">Nom du produit :</label>
+     <input type="text" id="nom" placeholder="Ex: Téléphone">
+
+     <label for="prix">Prix (€) :</label>
+     <input type="number" id="prix" placeholder="Ex: 299.99">
+
+     <label for="stock">Quantité en stock :</label>
+     <input type="number" id="stock" placeholder="Ex: 10">
+
+     <button id="btn-ajoute">Ajouter</button>
+    </section>
+
+    <!-- 📃 Affichage de la liste des produits -->
+     <section id="Liste-produits">
+      <h2>🗂️ Liste des produits</h2>
+      <ul id="produits"></ul> <!-- Cette balise sera remplie dynamiquement -->
+     </section>
+
+     <!-- 🛒 Section panier -->
+      <section id="panier">
+        <h2>🛒 Panier</h2>
+        <ul id="liste-panier"></ul>
+        <p><strong>Total :</strong> <span id="total-panier">0</span> €</p>
+        <button id="vider-panier">Vider le panier</button>
+</section>
+
+<!-- 🔗 Lien vers le fichier JavaScript -->
+ <script src="script.js"></script>
 </body>
 </html>
